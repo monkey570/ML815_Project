@@ -1,0 +1,15 @@
+.stfolder
+__pycache__/
+/.vscode/
+.pytest_cache/
+*.pyc
+/data/
+/docs/orchestrate.md
+/docs/architecture.md
+/venv/
+.env
+ss/
+/.github/
+*.code-workspace
+/.github/copilot-instructions.md
+# src/TinyRecursiveModels
