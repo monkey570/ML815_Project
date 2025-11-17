@@ -3,9 +3,10 @@ __pycache__/
 /.vscode/
 .pytest_cache/
 *.pyc
-/data/
-/docs/orchestrate.md
-/docs/architecture.md
+# /data/
+/model/
+docs/orchestrate.md
+docs/architecture.md
 /venv/
 .env
 ss/
