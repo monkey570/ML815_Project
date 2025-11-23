@@ -13,4 +13,13 @@ ss/
 /.github/
 *.code-workspace
 /.github/copilot-instructions.md
-# src/TinyRecursiveModels
+docs/
+ML815_Labs/
+# report/
+analysis_results/
+analysis/
+# logs/
+cheat_sheet.md
+report/
+src/
+data/

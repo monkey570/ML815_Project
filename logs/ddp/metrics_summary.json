@@ -1,0 +1,19 @@
+{
+  "train_runtime_seconds": 8084.4069,
+  "train_samples_per_second": 2.447,
+  "train_steps_per_second": 0.076,
+  "final_train_loss": 0.053742153359076734,
+  "memory_peak_per_gpu_mib": {
+    "0": 38589,
+    "1": 38133,
+    "2": 38321,
+    "3": 38169,
+    "4": 38139,
+    "5": 38067,
+    "6": 38469,
+    "7": 38143
+  },
+  "memory_peak_max_mib": 38589,
+  "memory_peak_min_mib": 38067,
+  "memory_peak_avg_mib": 38253.75
+}
